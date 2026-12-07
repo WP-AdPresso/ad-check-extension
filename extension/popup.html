@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad Check for Publishers</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="icons/icon32.png" alt="" width="20" height="20">
+    <span>Ad Check</span>
+  </div>
+  <div class="host" id="host"></div>
+</header>
+
+<main id="main">
+  <p class="loading" id="loading">Checking this page…</p>
+</main>
+
+<div class="actions" id="actions" hidden>
+  <button id="highlight" type="button">Highlight ads and affiliate links</button>
+  <button id="rerun" type="button" class="secondary">Check again</button>
+</div>
+
+<footer>
+  Made by <a href="https://wpadpresso.com/?utm_source=ad-check-extension&amp;utm_medium=extension&amp;utm_campaign=ad-check&amp;utm_content=footer" target="_blank" rel="noopener">AdPresso</a>, the WordPress ad plugin. Runs in your browser, sends no data.
+</footer>
+<script src="popup.js"></script>
+</body>
+</html>
