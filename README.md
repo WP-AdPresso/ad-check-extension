@@ -63,4 +63,6 @@ Made by [AdPresso](https://wpadpresso.com/tools/ad-check/), the WordPress ad plu
 
 ## License
 
-Copyright © 2026 Stephan Depta Softwareentwicklung. All rights reserved. See [LICENSE](LICENSE).
+Copyright © 2026 Stephan Depta Softwareentwicklung. Free software, licensed under the [GNU General Public License v2.0 or later](LICENSE).
+
+The names "AdPresso" and "Ad Check for Publishers" and the logo are not covered by the license. If you publish a modified version, give it a different name and icon.
