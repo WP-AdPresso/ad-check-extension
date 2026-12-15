@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Ad Check for Publishers: ads.txt, Ad Density & Affiliate Links",
+  "name": "Ad Check for Publishers by AdPresso: ads.txt, Ad Density & Affiliate Links",
   "short_name": "Ad Check",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check any page in one click: ads and networks, ad density, ads.txt, ad labels and affiliate links with rel=\"sponsored\".",
   "action": {
     "default_title": "Check the ads on this page",
