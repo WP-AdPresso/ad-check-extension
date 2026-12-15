@@ -2,9 +2,9 @@
 
 A free browser extension that checks the ad setup of any web page in one click: ads and ad networks, ad density, ads.txt, ad labels and affiliate links.
 
-[Add to Chrome](https://chromewebstore.google.com/detail/ad-check-for-publishers-a/idacmoafgcbikfendmmokiofhodfblam) · [Product page](https://wpadpresso.com/tools/ad-check/) · [Privacy policy](https://wpadpresso.com/tools/ad-check-privacy/)
+[Add to Chrome](https://chromewebstore.google.com/detail/ad-check-for-publishers-a/idacmoafgcbikfendmmokiofhodfblam) · [Add to Firefox](https://addons.mozilla.org/firefox/addon/ad-check-for-publishers/) · [Product page](https://wpadpresso.com/tools/ad-check/) · [Privacy policy](https://wpadpresso.com/tools/ad-check-privacy/)
 
-Works in Chrome, Edge, Brave and Opera. A Firefox version is in review.
+Works in Chrome, Edge, Brave, Opera and Firefox on desktop.
 
 ![Ad Check popup with the result for a page](docs/screenshot-overview.png)
 
