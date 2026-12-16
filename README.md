@@ -1,4 +1,4 @@
-# Ad Check for Publishers
+# Ad Check for Publishers by AdPresso
 
 A free browser extension that checks the ad setup of any web page in one click: ads and ad networks, ad density, ads.txt, ad labels and affiliate links.
 
